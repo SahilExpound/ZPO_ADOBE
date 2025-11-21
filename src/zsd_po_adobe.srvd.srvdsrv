@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for definition'
+define service ZSD_PO_ADOBE {
+  expose ZC_PO_ADOBE;
+}

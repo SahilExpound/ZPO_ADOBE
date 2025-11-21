@@ -1,0 +1,22 @@
+managed implementation in class zbp_i_po_adobe unique;
+strict ( 2 );
+
+define behavior for ZI_PO_ADOBE alias ZI_PO_ADOBE_DOC //alias <alias_name>
+with unmanaged save
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  action ( features : instance ) ZPRINT result [1] $self;
+  update;
+  field ( readonly ) PurchaseOrder;
+
+  mapping for ztpotable
+    {
+      PurchaseOrder = invno;
+      base64        = base64;
+    }
+
+
+
+}

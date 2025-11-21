@@ -1,0 +1,6 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_PO_ADOBE //alias <alias_name>
+{ use action zprint;
+}

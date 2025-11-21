@@ -1,0 +1,48 @@
+@Metadata.layer: #CORE
+@UI.headerInfo:{
+    typeName: 'Manufacturer Details',
+    typeNamePlural: 'Manufacturer Details',
+    title:{ type: #STANDARD, value: 'PurchaseOrder' } }
+
+annotate entity ZC_PO_ADOBE
+    with 
+{
+
+ @UI.facet: [{ id : 'MaterialNo',
+  purpose: #STANDARD,
+  type: #IDENTIFICATION_REFERENCE,
+  label: 'Manufacturer Details',
+   position: 10 }]
+ 
+ 
+ @UI.lineItem:       [{ position: 10, label: 'PurchaseOrder' },{ type: #FOR_ACTION , dataAction: 'ZPRINT', label: 'Generate Print'}]
+  @UI.identification: [{ position: 10, label: 'PurchaseOrder' }]
+  @UI.selectionField: [{ position: 10 }]
+    PurchaseOrder;
+    
+     
+ @UI.lineItem:       [{ position: 20, label: 'SupplierQuotationExternalID' }]
+  @UI.identification: [{ position: 20, label: 'SupplierQuotationExternalID' }]
+    SupplierQuotationExternalID;
+    
+     
+ @UI.lineItem:       [{ position: 30, label: 'PurchaseOrderDate' }]
+  @UI.identification: [{ position: 30, label: 'PurchaseOrderDate' }]
+    PurchaseOrderDate;
+    
+     
+ @UI.lineItem:       [{ position: 40, label: 'CreationDate' }]
+  @UI.identification: [{ position: 40, label: 'CreationDate' }]
+    CreationDate;
+    
+     
+ @UI.lineItem:       [{ position: 50, label: 'PaymentTerms' }]
+  @UI.identification: [{ position: 50, label: 'PaymentTerms' }]
+    PaymentTerms;
+    
+}
+
+
+
+
+  
